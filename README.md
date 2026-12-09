@@ -6,6 +6,6 @@ Article submitted in December 2026
 
 This folder contains:
 * This *README.md*
-* The repository *figures*
+* The repository *Figures*
 * The repository *Analog*
 * 
