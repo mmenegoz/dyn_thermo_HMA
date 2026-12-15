@@ -9,6 +9,9 @@ This folder contains:
 * The repository *Figures*
 * The repository *Computing_analogs*
 
-====Computing analogs:====
+# Computing analogs:
 
-*** For the model:**
+* **For the model:**
+
+* 1 Shifting grid: IPSL-CM6A-LR has a longitude grid from 0 to 360, in order to easily select different domains (see domain.py), it is necessary to shifted to grid from -180 to 180
+  ```IPSL_cdo_shifting_grid.sh```
