@@ -25,7 +25,7 @@ This folder contains:
 
 - Either in parallel for different months/variables/scenarios/ensemble member, using the standard script job_analog.sh embedded in the general script:
 
-```lance_analogs_parallel.sh```
+```lance_analogs_parallel.sh``` (modifying the list of member/month/exp/var/mip names in the script)
 
 4. Merge the monthly dynamical contributions in one netcdf:
 
@@ -35,7 +35,7 @@ This folder contains:
 
 - Either for an ensemble of experiments:
 
-```job_mon_to_fullnetcdf.sh```
+```job_mon_to_fullnetcdf.sh``` (modifying the list of member/month/exp/var/mip names in the script)
 
 5. Compute the residual anomalies, original pressure/temperature files minus dynamical contribution:
 
@@ -45,6 +45,6 @@ This folder contains:
 
 - Either for an ensemble of files:
 
-```job_total_residual_component_fullnetcdf.sh```
+```job_total_residual_component_fullnetcdf.sh``` (modifying the list of member/month/exp/var/mip names in the script)
 
 * **For the observations:**
