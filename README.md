@@ -13,5 +13,29 @@ This folder contains:
 
 * **For the model:**
 
-* 1 Shifting grid: IPSL-CM6A-LR has a longitude grid from 0 to 360, in order to easily select different domains (see domain.py), it is necessary to shifted to grid from -180 to 180
-  ```IPSL_cdo_shifting_grid.sh```
+1. Shifting grid: IPSL-CM6A-LR has a longitude grid from 0 to 360, in order to easily select different domains (see domain.py), it is necessary to shifted to grid from -180 to 180. Launch the following cdo script, for the surface pressure variable (psl) and your variable (e.g. temperature):
+
+```IPSL_cdo_shifting_grid.sh```
+
+3.  Launch the dynamical adjustment, based on Deser et al. (2016):
+
+- Either for one simulation, one variable and one month:
+
+```IPSL_dyn_adj_2fields_deser2016_MA_Nalarge.py MEMBER MONTH EXP VAR MIP```
+
+- Either in parallel for different months/variables/scenarios/ensemble member, using the standard script job_analog.sh embedded in the general script:
+
+```lance_analogs_parallel.sh```
+
+4. Merge the monthly dynamical contributions in one netcdf:
+
+- Either for one experiment: ```IPSL_mon_to_fullnetcdf.py MEMBER EXP VAR```
+
+- Either for an ensemble of experiments: ```job_mon_to_fullnetcdf.sh```
+
+5. Compute the residual anomalies, original pressure/temperature files minus dynamical contribution:
+
+- Either for one file: ```python IPSL_total_residual_component_fullnetcdf.py VAR MEMBER EXP```
+- Either for an ensemble of files: ```job_total_residual_component_fullnetcdf.sh```
+
+
