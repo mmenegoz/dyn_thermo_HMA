@@ -21,7 +21,7 @@ This folder contains:
 
 - Either for one simulation, one variable and one month:
 
-```IPSL_dyn_adj_2fields_deser2016_MA_Nalarge.py MEMBER MONTH EXP VAR MIP```
+```python IPSL_dyn_adj_2fields_deser2016_MA_Nalarge.py MEMBER MONTH EXP VAR MIP```
 
 - Either in parallel for different months/variables/scenarios/ensemble member, using the standard script job_analog.sh embedded in the general script:
 
@@ -29,13 +29,22 @@ This folder contains:
 
 4. Merge the monthly dynamical contributions in one netcdf:
 
-- Either for one experiment: ```IPSL_mon_to_fullnetcdf.py MEMBER EXP VAR```
+- Either for one experiment:
 
-- Either for an ensemble of experiments: ```job_mon_to_fullnetcdf.sh```
+```python IPSL_mon_to_fullnetcdf.py MEMBER EXP VAR```
+
+- Either for an ensemble of experiments:
+
+```job_mon_to_fullnetcdf.sh```
 
 5. Compute the residual anomalies, original pressure/temperature files minus dynamical contribution:
 
-- Either for one file: ```python IPSL_total_residual_component_fullnetcdf.py VAR MEMBER EXP```
-- Either for an ensemble of files: ```job_total_residual_component_fullnetcdf.sh```
+- Either for one file:
 
+```python IPSL_total_residual_component_fullnetcdf.py VAR MEMBER EXP```
 
+- Either for an ensemble of files:
+
+```job_total_residual_component_fullnetcdf.sh```
+
+* **For the observations:**
