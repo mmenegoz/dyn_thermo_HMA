@@ -7,5 +7,6 @@ Article submitted in December 2026
 This folder contains:
 * This *README.md*
 * The repository *Figures*
-* The repository *Analog*
-* 
+* The repository *Computing_analogs*
+
+**Computing analogs**
