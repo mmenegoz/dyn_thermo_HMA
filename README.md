@@ -9,4 +9,6 @@ This folder contains:
 * The repository *Figures*
 * The repository *Computing_analogs*
 
-**Computing analogs**
+====Computing analogs:====
+
+*** For the model:**
