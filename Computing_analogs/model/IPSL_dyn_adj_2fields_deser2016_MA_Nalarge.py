@@ -8,7 +8,7 @@ done
 '''
 
 import sys
-sys.path.insert(1, '/home/mmenegoz/travaux_martin/Analog/ClimAnag/')
+sys.path.insert(1, '/home/mmenegoz/travaux_martin/Analog/dyn_thermo_HMA/Computing_analogs/model/libhma/')
 import climbasis as climb
 from climbasis import *
 import domain as dom
@@ -195,7 +195,7 @@ valsY,anomsY=climb.monthly_selection(fieldY,rmon,iyrAmon,fyrAmon)
 Xh_year=[]
 Yh_year=[]
 for year in np.arange(iyrAmon,fyrAmon+1,1):
-    Xh,Yh=climAnalogs_piC_2fields(anomsXpiC,anomsX,anomsYpiC,year,Na,Ns,Nr,iyrpiC,fyrpiC)
+    Xh,Yh=dyn.climAnalogs_piC_2fields(anomsXpiC,anomsX,anomsYpiC,year,Na,Ns,Nr,iyrpiC,fyrpiC)
     Xh_year.append(Xh)
     Yh_year.append(Yh)
 
