@@ -1,13 +1,15 @@
 # dyn_thermo_HMA
 
-Forced circulation changes explains a substantial fraction of the anthropogenic warming in High Mountain Asia
+#### Forced circulation changes explains a substantial fraction of the anthropogenic warming in High Mountain Asia
+
 Martin Ménégoz, María Santolaria-Otín, Laurent Terray, Mickaël Lalande, Javier García-Serrano, Guillaume Gastineau.
+
 Article submitted in December 2026
 
 This folder contains:
 * This *README.md*
 * The repository *Figures*
-* The repository utils, that includes function for the plots
+* The repository utils, that includes functions needed in the plotting scripts.
 * The conda environment file environment.yml that can be used to build the python environment required to make the figures
 * The repository *Computing_analogs*. The method used to compute analogs for both the model and the observations is described below.
 
